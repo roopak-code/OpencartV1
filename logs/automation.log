@@ -1,0 +1,52 @@
+12:08:47.869 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+12:08:49.460 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+16:08:09.614 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\grouping.xml
+
+16:08:13.543 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+16:08:13.890 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+16:08:14.241 [main] INFO  testCases.AccountRegistrationTest -  Clicked on Register Link
+16:08:14.243 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+16:08:15.428 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+16:08:15.454 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+16:08:17.296 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is started******
+16:08:18.716 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is completed******
+17:08:56.202 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\grouping.xml
+
+17:08:59.550 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+17:08:59.751 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+17:08:00.012 [main] INFO  testCases.AccountRegistrationTest -  Clicked on Register Link
+17:08:00.014 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+17:08:01.100 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+17:08:01.134 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+17:08:03.019 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is started******
+17:08:07.954 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is completed******
+11:08:55.858 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+11:08:02.131 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:03.557 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:03.567 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:05.153 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:10.563 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:10.567 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:12.335 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:12.569 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+11:08:17.010 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:18.656 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:18.664 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:20.330 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:26.420 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:26.422 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:28.373 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+11:08:30.765 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:42.676 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:55.508 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:55.523 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:44.157 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:52.020 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:57.238 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+11:08:02.435 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******

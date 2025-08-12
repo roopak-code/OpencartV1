@@ -1,0 +1,54 @@
+15:08:47.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.131 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.134 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.134 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.134 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.134 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.136 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+15:08:47.136 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.138 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.138 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.138 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.138 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.148 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\AppData\Local\Temp\testng-eclipse-1944558319\testng-customsuite.xml
+
+15:08:47.180 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+15:08:47.406 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@5e77f0f4: 78 ms
+15:08:47.419 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1eef9aef: 13 ms
+15:08:47.433 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@7a11c4c7: 14 ms
+15:08:47.442 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4eeea57d: 9 ms
+15:08:47.450 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@3dd69f5a: 8 ms
+15:08:47.450 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3aa3193a: 0 ms
+15:08:00.848 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:06.865 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+15:08:07.102 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:07.573 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:07.576 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+15:08:08.250 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+15:08:09.021 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+15:08:28.105 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:31.586 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is started******
+15:08:33.086 [main] INFO  testCases.LoginTest - ******Login Test Case Execution is completed******
+11:08:16.396 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+11:08:24.168 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+11:08:24.250 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+11:08:24.521 [main] INFO  testCases.AccountRegistrationTest -  Clicked on Register Link
+11:08:24.522 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+11:08:25.699 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+11:08:25.737 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+12:08:34.431 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+12:08:39.478 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+12:08:40.888 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******
+12:08:40.892 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+12:08:42.352 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is started******
+12:08:47.866 [main] INFO  testCases.LoginDataDrivenTest - ******Login Data Driven Test Case Execution is completed******

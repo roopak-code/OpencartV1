@@ -1,0 +1,56 @@
+15:08:16.256 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:20.694 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+15:08:21.270 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:21.699 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:21.701 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+15:08:23.042 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+15:08:23.089 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+15:08:42.325 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\crossbrowser.xml
+
+15:08:45.771 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+15:08:45.922 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:46.287 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+15:08:46.391 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:46.393 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+15:08:46.970 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:47.397 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:47.397 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+15:08:48.429 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - Validating expected Message
+15:08:48.491 [TestNG-tests-2] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+15:08:49.390 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - Validating expected Message
+15:08:49.438 [TestNG-tests-1] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+15:08:16.921 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:22.415 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:11.287 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Roopak_Surisetty\JavaTraining\OpencartV1\testng.xml
+
+15:08:20.304 [main] INFO  testCases.AccountRegistrationTest - ******* Starting AccountRegistrationTest *****
+15:08:20.764 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:21.180 [main] INFO  testCases.AccountRegistrationTest -  Clicked on MyAccount Link
+15:08:21.182 [main] INFO  testCases.AccountRegistrationTest - Providing Customer Details
+15:08:21.706 [main] INFO  testCases.AccountRegistrationTest - Validating expected Message
+15:08:22.627 [main] INFO  testCases.AccountRegistrationTest - ******* Completed AccountRegistrationTest *****
+15:08:47.093 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+15:08:47.097 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:08:47.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.099 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.100 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.100 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.101 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.101 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.107 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+15:08:47.120 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+15:08:47.121 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.122 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:08:47.122 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.122 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.123 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:08:47.123 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:08:47.125 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
